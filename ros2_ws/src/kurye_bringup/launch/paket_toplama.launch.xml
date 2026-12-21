@@ -1,0 +1,9 @@
+<launch>
+  <node pkg="turtlesim" exec="turtlesim_node"/>
+  <node pkg="paket_toplama" exec="kurye_kontrol">
+    <param from="$(find-pkg-share kurye_bringup)/config/paket_toplama.yaml"/>
+  </node>
+  <node pkg="paket_toplama" exec="paket_uretici">
+    <param from="$(find-pkg-share kurye_bringup)/config/paket_toplama.yaml"/>
+  </node>
+</launch>

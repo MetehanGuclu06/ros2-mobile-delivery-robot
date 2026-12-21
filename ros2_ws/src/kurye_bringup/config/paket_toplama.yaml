@@ -1,0 +1,15 @@
+/kurye_kontrol:
+  ros__parameters:
+    en_yakini_once: true
+    # Robotun gerçek sınırlarına göre ayarlayın (kalibrasyon testine bakın)
+    max_lineer_hiz: 1.0
+    max_acisal_hiz: 3.0
+    min_acisal_hiz: 1.8
+    donus_esigi: 0.35
+    kp_lineer: 2.0
+    kp_acisal: 3.0
+
+/paket_uretici:
+  ros__parameters:
+    paket_on_eki: "kargo"
+    uretim_frekansi: 0.1
